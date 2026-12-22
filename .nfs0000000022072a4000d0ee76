@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shuqi"
+version = "0.1.0"
+description = "书契：Office 文档（OOXML）纯标准库最小读写 MCP 工具箱（office-editor-mcp 轻量化复刻）"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "tanbopiao"}]
+
+[project.scripts]
+shuqi = "shuqi:main"
+
+[tool.setuptools]
+py-modules = ["shuqi"]

@@ -1,0 +1,9 @@
+LICENSE
+README.md
+pyproject.toml
+shuqi.py
+shuqi.egg-info/PKG-INFO
+shuqi.egg-info/SOURCES.txt
+shuqi.egg-info/dependency_links.txt
+shuqi.egg-info/entry_points.txt
+shuqi.egg-info/top_level.txt
