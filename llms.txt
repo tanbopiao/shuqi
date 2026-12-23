@@ -1,0 +1,13 @@
+# shuqi
+
+> 书契 shuqi 复刻 theWDY/office-editor-mcp（MIT）的核心支柱，回到 OOXML 本质——zip + xml，用 zipfile + xml.etree 做最小读写。
+
+## 产品
+
+- shuqi: Office 文档（OOXML）纯标准库最小读写 MCP 工具箱：Word/Excel 最小创建与读取、PPT 读取，单文件零第三方依赖。
+
+## 文档
+
+- [README](README.md): 完整介绍与用法
+- [Agent 自装手册](docs/agent-setup.md): 环境确认 → 安装 → 验证 → MCP 接入 → 自检 → 常见问题
+- [证据包](docs/EVIDENCE.md): 声称即对账表与一键复现

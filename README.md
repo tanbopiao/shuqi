@@ -24,6 +24,15 @@ python shuqi.py demo /tmp/shuqi-demo     # 造一套样例文档并读回
 python shuqi.py read 报告.docx           # 命令行直读 docx/xlsx/pptx
 ```
 
+## Agent 一键接入
+
+```bash
+pip install shuqi                    # 或直接 python shuqi.py
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
+
 ## MCP 工具
 
 - `shuqi_docx_create`：创建最简 Word（标题＋小标题/段落），不覆盖已有文件
